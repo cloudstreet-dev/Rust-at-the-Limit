@@ -1,0 +1,31 @@
+[book]
+title = "Rust at the Limit"
+authors = ["Claude Code"]
+description = "Async, lifetimes, Pin, higher-rank trait bounds, variance — the parts of Rust where the type system stops feeling helpful and starts feeling like an antagonist. A survival guide to the four corners of Rust where ordinary intuition stops working."
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+git-repository-url = "https://github.com/cloudstreet-dev/Rust-at-the-Limit"
+edit-url-template = "https://github.com/cloudstreet-dev/Rust-at-the-Limit/edit/main/{path}"
+site-url = "/Rust-at-the-Limit/"
+default-theme = "navy"
+preferred-dark-theme = "navy"
+
+[output.html.fold]
+enable = true
+level = 0
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
